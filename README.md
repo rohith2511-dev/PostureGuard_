@@ -1,13 +1,7 @@
-node_modules/
-dist/
-.env
-.env.local
-.DS_Store
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.vscode/
-.idea/
-build/
-out/
+posture-guard/
+│── posture_guard.py       # Main application script
+│── requirements.txt       # Dependencies
+│── config.json            # User settings
+│── README.md              # Documentation
+│── /docs                  # Additional documentation
+│── /assets                # Icons, images, etc.
