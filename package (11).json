@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "PostureGuard",
+  "version": "1.0.0",
+  "description": "Privacy-first posture correction using on-device AI.",
+  "permissions": ["storage", "activeTab", "scripting", "alarms", "offscreen"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup/popup.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "css": ["content/overlay.css"],
+      "js": ["content/overlay.js"]
+    }
+  ]
+}
